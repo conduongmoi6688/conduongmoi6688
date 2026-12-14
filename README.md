@@ -1,16 +1,19 @@
-## Hi there 👋
+# Xin chào 👋
 
-<!--
-**conduongmoi6688/conduongmoi6688** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mình làm kênh **Vòng Nhân Quả**: những câu chuyện về nhân quả, tâm linh và triết lý sống.
 
-Here are some ideas to get you started:
+## Đang làm
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎬 Video kể chuyện dài và Shorts bằng tiếng Việt
+- 🛠️ Công cụ Python hỗ trợ làm video: giọng đọc, phụ đề, ảnh bìa, dựng draft CapCut
+- 🤖 Thử nghiệm quy trình sản xuất nội dung có AI hỗ trợ
+
+## Công cụ hay dùng
+
+`Python` · `ffmpeg` · `CapCut` · `Claude Code`
+
+## Ghé thăm
+
+- ▶️ YouTube: [Vòng Nhân Quả](https://www.youtube.com/channel/UCF-4Lbl2uMCIbTMZtJcukMg)
+
+> Gieo nhân lành, gặt quả ngọt.
